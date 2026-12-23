@@ -1,0 +1,13 @@
+model,type,n_pairs,pair_accuracy,mean_delta_cos
+CLIP ViT-B/32,object,1341,93.6,0.0316
+CLIP ViT-B/32,action,1613,85.8,0.0207
+CLIP ViT-B/32,color,1581,83.0,0.0153
+CLIP ViT-B/32,counting,1023,70.9,0.0062
+CLIP ViT-B/32,spatial,605,64.1,0.0039
+CLIP ViT-B/32,word order (shuffle),4962,92.4,0.0368
+SigLIP B/16-224,object,1341,95.4,0.0407
+SigLIP B/16-224,action,1613,86.1,0.0245
+SigLIP B/16-224,color,1581,87.3,0.0216
+SigLIP B/16-224,counting,1023,82.6,0.0126
+SigLIP B/16-224,spatial,605,66.0,0.0053
+SigLIP B/16-224,word order (shuffle),4962,80.1,0.0195

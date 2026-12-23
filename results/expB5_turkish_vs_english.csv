@@ -1,0 +1,7 @@
+model,query language,R@1,R@5,R@10,ms / query
+CLIP ViT-B/32,English,67.2,89.1,93.8,1.82
+CLIP ViT-B/32,Turkish,1.9,5.8,8.4,2.53
+SigLIP B/16-224,English,84.0,95.3,97.7,4.42
+SigLIP B/16-224,Turkish,27.7,52.6,63.8,4.5
+Multilingual CLIP (distilled) + CLIP image encoder,English,57.4,83.3,89.4,1.41
+Multilingual CLIP (distilled) + CLIP image encoder,Turkish,37.0,63.4,73.4,1.66

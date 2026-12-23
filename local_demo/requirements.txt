@@ -1,0 +1,12 @@
+torch
+transformers==5.24.1
+datasets==5.0.1
+gradio==6.33.0
+scikit-learn
+matplotlib
+pillow
+pandas
+numpy
+sentencepiece
+protobuf
+sentence-transformers

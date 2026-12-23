@@ -1,0 +1,16 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "datasets": "5.0.1",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "gpu_total_memory_GB": 14.56,
+  "cpu": "x86_64",
+  "cpu_count": 2,
+  "dataset": "nlphuji/flickr_1k_test_image_text_retrieval",
+  "n_images": 1000,
+  "n_captions": 5000,
+  "dataset_load_s": 15.7,
+  "total_notebook_runtime_note": "see Colab cell timings"
+}

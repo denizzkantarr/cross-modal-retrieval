@@ -1,0 +1,3 @@
+model,model_id,params_M,emb_dim,load_s,img_encode_s,img_per_s,txt_encode_s,txt_per_s,full_scoring_s,query_latency_t2i_ms,query_latency_i2t_ms,peak_gpu_MB,T2I R@1,T2I R@5,T2I R@10,T2I MedR,T2I MeanR,I2T R@1,I2T R@5,I2T R@10,I2T MedR,I2T MeanR
+CLIP ViT-B/32,openai/clip-vit-base-patch32,151.3,512,13.6,9.31,107.4,6.96,718.2,0.378,18.2,39.7,1203.0,58.78,83.42,90.06,1.0,6.04,79.5,95.0,98.1,1.0,2.09
+SigLIP B/16-224,google/siglip-base-patch16-224,203.2,768,11.5,14.26,70.1,17.77,281.3,0.219,8.1,18.8,1937.0,74.6,92.32,95.62,1.0,3.46,89.1,98.0,99.3,1.0,1.43

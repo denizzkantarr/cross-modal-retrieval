@@ -1,0 +1,497 @@
+[
+  {
+    "kind": "success",
+    "caption_idx": 4010,
+    "query": "Two men, dressed in business suits, wearing long black coats, sharing a blue plaid umbrella, standing against a graffiti painted brick wall.",
+    "gt_image": 802,
+    "gt_rank": 1,
+    "top5": [
+      [
+        802,
+        0.4239
+      ],
+      [
+        747,
+        0.272
+      ],
+      [
+        818,
+        0.2671
+      ],
+      [
+        375,
+        0.2627
+      ],
+      [
+        239,
+        0.2599
+      ]
+    ],
+    "gt_image_captions": [
+      "Two men, dressed in business suits, wearing long black coats, sharing a blue plaid umbrella, standing against a graffiti painted brick wall.",
+      "Two young men in long jackets stand under an umbrella in front of a brick wall with graffiti.",
+      "Two men in suits standing under an umbrella, next to a wall covered in graffiti.",
+      "Two men in suits under an umbrella and in front of graffiti.",
+      "Two men in black holding an umbrella in the street."
+    ],
+    "top1_image_captions": null,
+    "siglip_gt_rank": 1
+  },
+  {
+    "kind": "success",
+    "caption_idx": 3742,
+    "query": "A rhythmic gymnast in a blue and pink outfit performs a ribbon routine.",
+    "gt_image": 748,
+    "gt_rank": 1,
+    "top5": [
+      [
+        748,
+        0.4336
+      ],
+      [
+        824,
+        0.2845
+      ],
+      [
+        22,
+        0.2632
+      ],
+      [
+        847,
+        0.2541
+      ],
+      [
+        379,
+        0.2495
+      ]
+    ],
+    "gt_image_captions": [
+      "A gymnast in a blue and pink leotard is standing on her right foot with her left foot in the air and waving a ribbon.",
+      "A young woman wearing pink and blue is performing gymnastic feats while twirling a ribbon.",
+      "A rhythmic gymnast in a blue and pink outfit performs a ribbon routine.",
+      "A woman on a large floor twirling ribbons and she is wearing a uniform.",
+      "Rhythmic gymnasts are new to the competitive olympics."
+    ],
+    "top1_image_captions": null,
+    "siglip_gt_rank": 1
+  },
+  {
+    "kind": "success",
+    "caption_idx": 1803,
+    "query": "A man is walking past a large sign that says E.S.E. Electronics.",
+    "gt_image": 360,
+    "gt_rank": 1,
+    "top5": [
+      [
+        360,
+        0.4212
+      ],
+      [
+        857,
+        0.2765
+      ],
+      [
+        816,
+        0.2736
+      ],
+      [
+        873,
+        0.2657
+      ],
+      [
+        50,
+        0.2654
+      ]
+    ],
+    "gt_image_captions": [
+      "An African-American male wearing black shoes carrying a black bag walks along a yellow wall with the words \"E.S.E. Electronics\" painted on it.",
+      "An African American man is posing in front of an E.S.E. Electronics advertisement billboard after purchasing items from the local liquor store.",
+      "A man carrying a bag gesticulates at the photographer while walking in front of a large advertisement.",
+      "A man is walking past a large sign that says E.S.E. Electronics.",
+      "A man carrying a bag walks past an electronics sign."
+    ],
+    "top1_image_captions": null,
+    "siglip_gt_rank": 1
+  },
+  {
+    "kind": "failure",
+    "caption_idx": 2139,
+    "query": "A young girl plays as a woman talks on phone.",
+    "gt_image": 427,
+    "gt_rank": 508,
+    "top5": [
+      [
+        721,
+        0.3274
+      ],
+      [
+        265,
+        0.2953
+      ],
+      [
+        616,
+        0.2895
+      ],
+      [
+        194,
+        0.2884
+      ],
+      [
+        204,
+        0.2871
+      ]
+    ],
+    "gt_image_captions": [
+      "A child leans over a display made up of blue and yellow plastic, while an adult looks on.",
+      "A young girl plays at a large sand box, while a woman sits and chats on a cellphone.",
+      "A water play table in which a game can be played.",
+      "A maze of blue and yellow walls in front of a lady",
+      "A young girl plays as a woman talks on phone."
+    ],
+    "top1_image_captions": [
+      "Brown-haired girl wearing a green tank top, talking on a cellphone.",
+      "A woman in a tank top, walks through a market on her cellphone.",
+      "A woman in a green-patterned shirt is talking on a cellphone.",
+      "A girl in a green shirt talking on a cellphone.",
+      "Young woman in market talking on cellphone."
+    ],
+    "siglip_gt_rank": 378
+  },
+  {
+    "kind": "failure",
+    "caption_idx": 3442,
+    "query": "This man and women lost something and is looking for it.",
+    "gt_image": 688,
+    "gt_rank": 430,
+    "top5": [
+      [
+        42,
+        0.2581
+      ],
+      [
+        93,
+        0.2562
+      ],
+      [
+        463,
+        0.2527
+      ],
+      [
+        122,
+        0.2522
+      ],
+      [
+        254,
+        0.25
+      ]
+    ],
+    "gt_image_captions": [
+      "A woman peering over the edge of a boat while a man walks behind her",
+      "A woman leans over the bow of a boat while a man walks by.",
+      "This man and women lost something and is looking for it.",
+      "Two people are spending good time in their boat.",
+      "Blond woman hanging over the edge."
+    ],
+    "top1_image_captions": [
+      "A man in glasses and an Asian woman are seated across from each other in a subway train.",
+      "Two men and one woman are sitting in a subway train.",
+      "Several people sit on a train.",
+      "People sit inside a train.",
+      "People on a subway."
+    ],
+    "siglip_gt_rank": 51
+  },
+  {
+    "kind": "failure",
+    "caption_idx": 2479,
+    "query": "A woman and three children.",
+    "gt_image": 495,
+    "gt_rank": 386,
+    "top5": [
+      [
+        451,
+        0.2986
+      ],
+      [
+        403,
+        0.291
+      ],
+      [
+        742,
+        0.2859
+      ],
+      [
+        259,
+        0.2854
+      ],
+      [
+        722,
+        0.2848
+      ]
+    ],
+    "gt_image_captions": [
+      "A woman is playing with two children on a seesaw in a playground.",
+      "A woman playing with two young boys at a park",
+      "A woman and three kids play at a park.",
+      "Woman on four way seesaw with 2 kids.",
+      "A woman and three children."
+    ],
+    "top1_image_captions": [
+      "Woman in a white and gold shirt holding a baby and with three children and a man in a jacket.",
+      "An african family are standing in front of some makeshift houses.",
+      "A black mother and five children in a rural area",
+      "Family standing in a small village.",
+      "A family in the desert."
+    ],
+    "siglip_gt_rank": 69
+  },
+  {
+    "kind": "near miss",
+    "caption_idx": 0,
+    "query": "The man with pierced ears is wearing glasses and an orange hat.",
+    "gt_image": 0,
+    "gt_rank": 3,
+    "top5": [
+      [
+        164,
+        0.3026
+      ],
+      [
+        434,
+        0.2971
+      ],
+      [
+        0,
+        0.297
+      ],
+      [
+        156,
+        0.2895
+      ],
+      [
+        599,
+        0.2877
+      ]
+    ],
+    "gt_image_captions": [
+      "The man with pierced ears is wearing glasses and an orange hat.",
+      "A man with glasses is wearing a beer can crocheted hat.",
+      "A man with gauges and glasses is wearing a Blitz hat.",
+      "A man in an orange hat starring at something.",
+      "A man wears an orange hat and glasses."
+    ],
+    "top1_image_captions": [
+      "An Asian man in a green uniform shirt with a white speckled headband is using a torch to cook food in a restaurant.",
+      "A man, wearing a green shirt, is cooking food in a restaurant.",
+      "Two men dressed in green are preparing food in a restaurant.",
+      "A check with a green shirt uses a blowtorch on some food.",
+      "Two men cooking fast food."
+    ],
+    "siglip_gt_rank": 1
+  },
+  {
+    "kind": "near miss",
+    "caption_idx": 2,
+    "query": "A man with gauges and glasses is wearing a Blitz hat.",
+    "gt_image": 0,
+    "gt_rank": 2,
+    "top5": [
+      [
+        695,
+        0.3035
+      ],
+      [
+        0,
+        0.2944
+      ],
+      [
+        156,
+        0.2752
+      ],
+      [
+        57,
+        0.2725
+      ],
+      [
+        599,
+        0.2703
+      ]
+    ],
+    "gt_image_captions": [
+      "The man with pierced ears is wearing glasses and an orange hat.",
+      "A man with glasses is wearing a beer can crocheted hat.",
+      "A man with gauges and glasses is wearing a Blitz hat.",
+      "A man in an orange hat starring at something.",
+      "A man wears an orange hat and glasses."
+    ],
+    "top1_image_captions": [
+      "A man smoking a cigarette and wearing a NY baseball cap is looking down at a camera.",
+      "A man smoking a cigarette and wearing a yankees hat trying to operate a camera.",
+      "An older man with a cigarette in his mouth and a ball cap inspects his camera.",
+      "A man wearing a tank-top and a baseball cap holding a camera.",
+      "Man smoking, while inspecting his camera."
+    ],
+    "siglip_gt_rank": 1
+  },
+  {
+    "kind": "failure (spatial)",
+    "caption_idx": 4574,
+    "query": "A race between friends at the park.",
+    "gt_image": 914,
+    "gt_rank": 269,
+    "top5": [
+      [
+        608,
+        0.3056
+      ],
+      [
+        987,
+        0.3028
+      ],
+      [
+        397,
+        0.3004
+      ],
+      [
+        596,
+        0.2982
+      ],
+      [
+        119,
+        0.2967
+      ]
+    ],
+    "gt_image_captions": [
+      "Multiple teenagers outdoors racing against each other while sitting on bouncing balls.",
+      "Three kids are bouncing on large rubber balls in a grass field as other people watch.",
+      "Spectators laugh as three people ride exercise balls down a field.",
+      "Three woman bouncing on balls in the grass.",
+      "A race between friends at the park."
+    ],
+    "top1_image_captions": [
+      "Three dogs running in grass, one carrying a tennis ball in mouth.",
+      "The black dog runs with a ball with two smaller dogs behind it.",
+      "Three dogs playing in a field, one with a ball in its mouth.",
+      "Two small dogs follow a larger dog with a tennis ball",
+      "Three dogs race towards the viewer over a lawn."
+    ],
+    "siglip_gt_rank": 67
+  },
+  {
+    "kind": "i2t failure",
+    "image_idx": 9,
+    "best_gt_rank": 237,
+    "top5": [
+      [
+        "A squatting couple outdoors, engaged with a kneeling street performer or vendor reading from a book of manga.",
+        0.3459,
+        false
+      ],
+      [
+        "A woman sitting on a bench next to someone wearing a hat and sitting in a wheelchair.",
+        0.3396,
+        false
+      ],
+      [
+        "Two blond women sit outside as people walk by wearing casual clothing and some wearing bookbags.",
+        0.3375,
+        false
+      ],
+      [
+        "A man and woman sitting on the sidewalk.",
+        0.3371,
+        false
+      ],
+      [
+        "A woman is sitting on a bench next to a person in a wheelchair.",
+        0.3362,
+        false
+      ]
+    ],
+    "gt_captions": [
+      "A man wearing a reflective vest sits on the sidewalk and holds up pamphlets with bicycles on the cover.",
+      "Man in bright yellow vest displays bicycle safety information on street.",
+      "A man and woman talking are interrupted and a man covers his face.",
+      "A man in a vest is sitting in a chair and holding magazines.",
+      "A construction worker holds a sign about bicycling."
+    ]
+  },
+  {
+    "kind": "i2t failure",
+    "image_idx": 587,
+    "best_gt_rank": 93,
+    "top5": [
+      [
+        "A policeman is on a bike waiting for the light to change.",
+        0.3067,
+        false
+      ],
+      [
+        "A person biking near trees.",
+        0.304,
+        false
+      ],
+      [
+        "People are riding bicycles in the street, and they are all wearing helmets.",
+        0.2974,
+        false
+      ],
+      [
+        "A young man rides a skateboard down a town road with a yellow railing behind him.",
+        0.2967,
+        false
+      ],
+      [
+        "A gentleman is riding his bike in the city.",
+        0.2965,
+        false
+      ]
+    ],
+    "gt_captions": [
+      "A police officer walking out of his parked vehicle and about the approach a yellow vehicle.",
+      "A man in a uniform walking on a street with two cars and a tree.",
+      "The partially obscured car is visible to the man in uniform.",
+      "A guy who got out of his car with trees around.",
+      "A man in uniform is walking by a car."
+    ]
+  },
+  {
+    "kind": "i2t success",
+    "image_idx": 0,
+    "best_gt_rank": 1,
+    "top5": [
+      [
+        "A man with glasses is wearing a beer can crocheted hat.",
+        0.3575,
+        true
+      ],
+      [
+        "A man wears an orange hat and glasses.",
+        0.3317,
+        true
+      ],
+      [
+        "A man in an orange hat starring at something.",
+        0.3113,
+        true
+      ],
+      [
+        "The man with pierced ears is wearing glasses and an orange hat.",
+        0.297,
+        true
+      ],
+      [
+        "A man with gauges and glasses is wearing a Blitz hat.",
+        0.2944,
+        true
+      ]
+    ],
+    "gt_captions": [
+      "The man with pierced ears is wearing glasses and an orange hat.",
+      "A man with glasses is wearing a beer can crocheted hat.",
+      "A man with gauges and glasses is wearing a Blitz hat.",
+      "A man in an orange hat starring at something.",
+      "A man wears an orange hat and glasses."
+    ]
+  }
+]

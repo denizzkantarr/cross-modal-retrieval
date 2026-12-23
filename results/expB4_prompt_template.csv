@@ -1,0 +1,5 @@
+model,query form,R@1,R@5,R@10
+CLIP ViT-B/32,raw caption,58.78,83.42,90.06
+CLIP ViT-B/32,"""a photo of "" + caption",59.86,83.94,90.32
+SigLIP B/16-224,raw caption,74.6,92.32,95.62
+SigLIP B/16-224,"""a photo of "" + caption",73.84,91.8,95.58

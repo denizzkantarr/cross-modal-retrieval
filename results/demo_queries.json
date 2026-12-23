@@ -1,0 +1,309 @@
+{
+  "t2i": {
+    "a dog running on the beach": [
+      [
+        373,
+        0.3318
+      ],
+      [
+        428,
+        0.3132
+      ],
+      [
+        168,
+        0.3064
+      ],
+      [
+        578,
+        0.3053
+      ],
+      [
+        313,
+        0.3041
+      ]
+    ],
+    "a man in a red shirt riding a bicycle": [
+      [
+        465,
+        0.3304
+      ],
+      [
+        518,
+        0.2837
+      ],
+      [
+        718,
+        0.2836
+      ],
+      [
+        110,
+        0.2818
+      ],
+      [
+        850,
+        0.2759
+      ]
+    ],
+    "two children playing soccer on a field": [
+      [
+        320,
+        0.3239
+      ],
+      [
+        987,
+        0.3089
+      ],
+      [
+        329,
+        0.3024
+      ],
+      [
+        310,
+        0.2988
+      ],
+      [
+        944,
+        0.2938
+      ]
+    ],
+    "a woman standing to the left of a man": [
+      [
+        245,
+        0.2918
+      ],
+      [
+        152,
+        0.2808
+      ],
+      [
+        204,
+        0.2802
+      ],
+      [
+        42,
+        0.2794
+      ],
+      [
+        504,
+        0.2761
+      ]
+    ],
+    "people sitting at a table in a restaurant": [
+      [
+        568,
+        0.3158
+      ],
+      [
+        592,
+        0.3094
+      ],
+      [
+        773,
+        0.3085
+      ],
+      [
+        571,
+        0.3063
+      ],
+      [
+        817,
+        0.3049
+      ]
+    ],
+    "a snowboarder in the air": [
+      [
+        844,
+        0.3106
+      ],
+      [
+        300,
+        0.2873
+      ],
+      [
+        22,
+        0.2833
+      ],
+      [
+        566,
+        0.2821
+      ],
+      [
+        354,
+        0.282
+      ]
+    ]
+  },
+  "i2t": {
+    "0": [
+      [
+        "A man with glasses is wearing a beer can crocheted hat.",
+        0.3575,
+        true
+      ],
+      [
+        "A man wears an orange hat and glasses.",
+        0.3317,
+        true
+      ],
+      [
+        "A man in an orange hat starring at something.",
+        0.3113,
+        true
+      ],
+      [
+        "The man with pierced ears is wearing glasses and an orange hat.",
+        0.297,
+        true
+      ],
+      [
+        "A man with gauges and glasses is wearing a Blitz hat.",
+        0.2944,
+        true
+      ]
+    ],
+    "10": [
+      [
+        "Woman wearing brown sandals and blue jeans, in a white shirt, holding a baby under a tall tree.",
+        0.3428,
+        false
+      ],
+      [
+        "A woman with short hair holds a small baby in her arms.",
+        0.3417,
+        false
+      ],
+      [
+        "A baby boy in a blue and white striped shirt is sitting on his mother's shoulders.",
+        0.3383,
+        true
+      ],
+      [
+        "A smiling woman holding a smiling child.",
+        0.3202,
+        false
+      ],
+      [
+        "A woman with short black hair in a blue t-shirt holds a baby in pink clothes with a pacifier.",
+        0.3157,
+        false
+      ]
+    ],
+    "100": [
+      [
+        "A girl in a black shirt is smiling as she works behind a bar.",
+        0.3777,
+        true
+      ],
+      [
+        "A woman in a white shirt works behind the counter at a cafe.",
+        0.3543,
+        false
+      ],
+      [
+        "A woman wearing a pink shirt and red apron stands in her restaurant holding food and surrounded by bagged breads, a microwave and the chalkboard menu up on the wall.",
+        0.3502,
+        false
+      ],
+      [
+        "A woman with a black shirt and tan apron is standing behind a counter in a restaurant.",
+        0.35,
+        true
+      ],
+      [
+        "A happy woman is preparing a refreshment at a coffee shop.",
+        0.3362,
+        true
+      ]
+    ]
+  },
+  "t2i_turkish": {
+    "sahilde ko\u015fan bir k\u00f6pek": [
+      [
+        578,
+        0.3305
+      ],
+      [
+        373,
+        0.3243
+      ],
+      [
+        428,
+        0.3135
+      ],
+      [
+        313,
+        0.3098
+      ],
+      [
+        363,
+        0.3074
+      ]
+    ],
+    "k\u0131rm\u0131z\u0131 ti\u015f\u00f6rtl\u00fc bisiklet s\u00fcren bir adam": [
+      [
+        465,
+        0.3124
+      ],
+      [
+        110,
+        0.2953
+      ],
+      [
+        718,
+        0.2683
+      ],
+      [
+        587,
+        0.2683
+      ],
+      [
+        354,
+        0.2673
+      ]
+    ],
+    "\u00e7imenlerde futbol oynayan iki \u00e7ocuk": [
+      [
+        320,
+        0.3195
+      ],
+      [
+        329,
+        0.3157
+      ],
+      [
+        310,
+        0.3074
+      ],
+      [
+        987,
+        0.3027
+      ],
+      [
+        755,
+        0.3016
+      ]
+    ],
+    "karda kayak yapan bir ki\u015fi": [
+      [
+        844,
+        0.2901
+      ],
+      [
+        833,
+        0.2829
+      ],
+      [
+        3,
+        0.2809
+      ],
+      [
+        920,
+        0.28
+      ],
+      [
+        382,
+        0.2748
+      ]
+    ]
+  }
+}

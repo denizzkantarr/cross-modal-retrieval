@@ -1,0 +1,13 @@
+model,query type,n queries,R@1,R@5,R@10,avg words
+CLIP ViT-B/32,all captions,5000,58.78,83.42,90.06,12.3
+CLIP ViT-B/32,object/scene only,1299,57.66,83.14,90.53,10.5
+CLIP ViT-B/32,color,1581,63.44,85.9,91.84,15.1
+CLIP ViT-B/32,action,2309,58.16,82.85,89.35,12.8
+CLIP ViT-B/32,counting,1023,57.67,83.09,89.74,12.2
+CLIP ViT-B/32,spatial,729,59.95,82.85,89.57,15.2
+SigLIP B/16-224,all captions,5000,74.6,92.32,95.62,12.3
+SigLIP B/16-224,object/scene only,1299,70.82,91.61,95.77,10.5
+SigLIP B/16-224,color,1581,83.05,95.64,97.41,15.1
+SigLIP B/16-224,action,2309,74.36,91.64,95.02,12.8
+SigLIP B/16-224,counting,1023,74.88,92.08,95.31,12.2
+SigLIP B/16-224,spatial,729,78.33,92.32,94.51,15.2
